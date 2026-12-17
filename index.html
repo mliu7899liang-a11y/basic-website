@@ -164,6 +164,16 @@ footer a{color:#8fc1f0}
 <p>We are testing data-recovery applications for SD cards and external drives, checking whether free scans accurately preview recoverable files before any payment. Results will be published here after testing — no rankings until the tests are done.</p></div>
 </article>
 
+<section class="plain" id="tools">
+<h2>Free Tools</h2>
+<h3>Storage Size Converter</h3>
+<p><input id="gb" type="number" placeholder="GB" style="padding:8px"> <button onclick="document.getElementById('out1').textContent=(document.getElementById('gb').value*0.9313).toFixed(2)+' GiB usable (approx.)'">Convert</button> <span id="out1"></span></p>
+<p>Drive makers label capacity in GB (1000-based); your OS shows GiB (1024-based). A 500 GB drive showing ~465 GiB is normal, not lost space.</p>
+<h3>Recovery Time Estimator</h3>
+<p><input id="sz" type="number" placeholder="Data GB" style="padding:8px"> <input id="sp" type="number" placeholder="Speed MB/s" style="padding:8px"> <button onclick="var h=document.getElementById('sz').value*1000/document.getElementById('sp').value/3600;document.getElementById('out2').textContent='≈ '+h.toFixed(1)+' hours'">Estimate</button> <span id="out2"></span></p>
+<p>Estimate for copying recovered files to a destination drive. Always recover to a different drive than the source.</p>
+</section>
+
 <section class="plain" id="about">
 <h2>About FixIt Guides</h2>
 <p>FixIt Guides is an independent troubleshooting site. We write step-by-step guides for the problems people actually search for at 11 p.m. — a phone stuck on the Apple logo, a drive Windows wants to format, a PDF that refuses to open. Every guide starts with free, built-in options before mentioning any paid tool, and we only recommend software we have tested ourselves.</p>

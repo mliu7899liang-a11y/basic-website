@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mliu7899liang-a11y.github.io/basic-website/sitemap.xml
