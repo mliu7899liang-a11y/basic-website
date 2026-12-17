@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FixIt Guides — Practical Troubleshooting for Phones, Drives &amp; Documents</title>
+<meta name="description" content="Free, step-by-step troubleshooting guides: iPhone error 4013 and boot loops, recovering files from RAW drives, and repairing corrupted PDFs.">
+<style>
+:root{--ink:#17202a;--muted:#5d6d7e;--accent:#1a6fc4;--bg:#f7f9fb;--card:#fff;--line:#dde5ec;--warn:#fff8e6;--warnline:#e8c96a}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+header{background:#10243a;color:#fff;padding:56px 20px 44px;text-align:center}
+header h1{margin:0 0 8px;font-size:2.2rem;letter-spacing:-.5px}header p{color:#b9cbdd;max-width:640px;margin:0 auto}
+nav{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;text-align:center;position:sticky;top:0}
+nav a{color:var(--accent);text-decoration:none;margin:0 14px;font-weight:600;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:36px 20px 60px}
+article,section.plain{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:32px 36px;margin-bottom:32px}
+article h2,section.plain h2{margin-top:0;font-size:1.55rem;line-height:1.3}
+.meta{color:var(--muted);font-size:.88rem;margin-bottom:18px}
+h3{margin:24px 0 8px;font-size:1.08rem}ol,ul{padding-left:22px}li{margin-bottom:8px}
+.callout{background:var(--warn);border:1px solid var(--warnline);border-radius:8px;padding:14px 18px;margin:18px 0;font-size:.95rem}
+.toolbox{border:1px dashed #a9bfd4;border-radius:8px;padding:16px 20px;margin-top:22px;background:#f2f7fc}
+.toolbox h4{margin:0 0 6px}.toolbox p{margin:0;color:var(--muted);font-size:.93rem}
+footer{background:#10243a;color:#b9cbdd;text-align:center;padding:32px 20px;font-size:.9rem}
+footer a{color:#8fc1f0}
+@media(max-width:600px){article,section.plain{padding:24px 20px}header h1{font-size:1.7rem}}
+</style>
+</head>
+<body>
+<header>
+<h1>FixIt Guides</h1>
+<p>Free, plain-English troubleshooting for everyday tech problems — phones that won't boot, drives that won't open, and documents that won't read. No jargon, no scare tactics.</p>
+</header>
+<nav>
+<a href="#iphone-4013">iPhone Error 4013</a>
+<a href="#raw-drive">RAW Drive Recovery</a>
+<a href="#corrupt-pdf">Corrupted PDF</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+<main>
+
+<article id="iphone-4013">
+<h2>iPhone Error 4013 / Boot Loop: What It Means and How to Troubleshoot</h2>
+<p class="meta">Updated December 2026 · Reading time: 6 minutes · Applies to iPhone models with Face ID and Touch ID</p>
+<p>Error 4013 appears in Finder or iTunes when a restore or update fails partway through, often leaving the iPhone stuck on the Apple logo (a "boot loop"). It usually points to a communication problem between the computer and the phone during the restore — a bad cable, outdated restore software, a security program interfering, or, in some cases, a hardware fault. Work through the steps below in order; most software-related cases are resolved by step 4.</p>
+<div class="callout"><strong>Before you start:</strong> a restore erases the device. If the phone still unlocks, back it up first (iCloud or computer). If it is already stuck on the Apple logo, your most recent backup is what you will restore from.</div>
+<h3>Step 1 — Rule out the cable and port</h3>
+<ol>
+<li>Use an original or MFi-certified USB cable; third-party cables are the most common cause of mid-restore failures.</li>
+<li>Plug directly into the computer — no USB hubs or adapters.</li>
+<li>Try a different USB port, and inspect the phone's charging port for lint or debris.</li>
+</ol>
+<h3>Step 2 — Update the restore software</h3>
+<ol>
+<li>On a Mac, install the latest macOS update so Finder is current.</li>
+<li>On Windows, update iTunes (Microsoft Store) or the Apple Devices app to the latest version.</li>
+<li>Restart the computer, then retry <strong>Update</strong> first — it keeps your data if it succeeds.</li>
+</ol>
+<h3>Step 3 — Force restart, then recovery mode</h3>
+<ol>
+<li><strong>Force restart (Face ID models):</strong> press Volume Up, press Volume Down, then hold the Side button until the Apple logo appears.</li>
+<li>If it loops again, connect to the computer and enter <strong>recovery mode</strong>: repeat the sequence but keep holding Side until the recovery screen (cable pointing to a computer) appears.</li>
+<li>Choose <strong>Update</strong> first. Only choose <strong>Restore</strong> if Update fails repeatedly — Restore erases everything.</li>
+</ol>
+<h3>Step 4 — Remove software interference</h3>
+<ul>
+<li>Temporarily disable third-party antivirus/firewall on Windows during the restore.</li>
+<li>Try a different computer if available — this separates computer-side from phone-side problems.</li>
+<li>Ensure at least 10 GB free disk space for the firmware download.</li>
+</ul>
+<h3>Step 5 — When it is probably hardware</h3>
+<p>If error 4013 persists across cables and computers, or follows a drop or liquid exposure, the fault is likely hardware (commonly storage or board-level). Further restore attempts rarely help; a repair shop or Apple Support can run a diagnostic. If the data matters and there is no backup, ask about data-recovery options <em>before</em> authorizing part replacement.</p>
+<div class="toolbox"><h4>Tools we are evaluating</h4>
+<p>We are currently testing iOS system-repair utilities that claim to fix boot loops without data loss. Hands-on results will be published here after testing — we do not publish scores or recommendations for tools we have not used ourselves.</p></div>
+</article>
+
+<article id="raw-drive">
+<h2>How to Recover Deleted Files from a RAW Drive (Without Making It Worse)</h2>
+<p class="meta">Updated December 2026 · Reading time: 7 minutes · Windows external drives, USB sticks, and SD cards</p>
+<p>When Windows shows a drive as "RAW" and offers to format it, Windows can no longer read the file system (NTFS, exFAT, or FAT32). The files are often still physically present — the index pointing to them is damaged. The golden rule: <strong>do not format, and do not write anything to the drive</strong> until you have recovered what you need.</p>
+<div class="callout"><strong>Stop first:</strong> every write can overwrite recoverable data. If the files are irreplaceable, consider professional recovery before experimenting.</div>
+<h3>Step 1 — Check the basics</h3>
+<ol>
+<li>Try a different USB cable and port; a flaky connection can make a healthy drive look RAW.</li>
+<li>Open <strong>Disk Management</strong> and confirm the drive shows its correct capacity. Capacity 0 or wildly wrong means failing hardware — stop and seek professional help.</li>
+<li>Try the drive on another computer to rule out a driver problem.</li>
+</ol>
+<h3>Step 2 — Do not run repair tools yet</h3>
+<p>Running <code>chkdsk /f</code> or accepting the format prompt writes to the drive and can destroy the file records you need. Recovery first, repair afterwards.</p>
+<h3>Step 3 — Recover to a different drive</h3>
+<ol>
+<li>Prepare a destination drive with enough free space for the data you hope to recover.</li>
+<li>Use data-recovery software to <strong>scan</strong> the RAW drive (read-only) and preview findings — filenames/folders if records survive, file types if only raw data remains.</li>
+<li>Recover important files first, saving <strong>only</strong> to the destination drive.</li>
+<li>Open a sample of recovered files to verify integrity before touching the source drive again.</li>
+</ol>
+<h3>Step 4 — After recovery</h3>
+<ul>
+<li>Format the RAW drive (exFAT for cross-platform, NTFS for Windows-only) and run a full surface scan before trusting it again.</li>
+<li>If it keeps turning RAW, replace it — recurring corruption usually signals failing hardware.</li>
+<li>Keep backups: one copy on the computer, one external, one off-site/cloud.</li>
+</ul>
+<div class="toolbox"><h4>Tools we are evaluating</h4>
+<p>We are testing data-recovery applications on a deliberately corrupted test drive, measuring how many files each recovers intact. Results will be published here after testing — no rankings until the tests are done.</p></div>
+</article>
+
+<article id="corrupt-pdf">
+<h2>How to Fix a Corrupted PDF That Won't Open</h2>
+<p class="meta">Updated December 2026 · Reading time: 5 minutes · Windows, macOS, and the web</p>
+<p>A PDF triggering "file is damaged" errors is not always lost. PDFs have a forgiving structure, and many readers rebuild a broken index on the fly. Try these free steps first.</p>
+<h3>Step 1 — Re-download or re-copy</h3>
+<ol>
+<li>Download again — interrupted downloads are the most common cause of "corruption."</li>
+<li>Check file size: 0 KB or suspiciously tiny means an incomplete download, not a repairable document.</li>
+<li>For email attachments, ask the sender to re-send, ideally zipped.</li>
+</ol>
+<h3>Step 2 — Try a different reader</h3>
+<ul>
+<li>Open it in a browser (Chrome, Edge, Firefox have built-in viewers) — browsers are often more tolerant.</li>
+<li>Try Adobe Acrobat Reader if you used a browser, or vice versa.</li>
+<li>On a Mac, try Preview; it rebuilds damaged cross-reference tables automatically in many cases.</li>
+</ul>
+<h3>Step 3 — Re-print to a new PDF</h3>
+<ol>
+<li>If any reader opens it even partially, <strong>Print → Save as PDF</strong> creates a fresh clean copy.</li>
+<li>Online repair services exist, but never upload sensitive documents (contracts, IDs, financial records) to third-party sites.</li>
+</ol>
+<h3>Step 4 — Extract what you can</h3>
+<ul>
+<li>Extract readable pages into a new file so part of the document survives.</li>
+<li>For scans, OCR can recover text from page images even when PDF structure is broken.</li>
+<li>If password-protected, confirm the password — a wrong one looks exactly like corruption.</li>
+</ul>
+<h3>Step 5 — Prevent the next one</h3>
+<p>Keep important PDFs in two places, copy files off removable drives before editing, and beware "optimizer" tools that rewrite in place without a backup.</p>
+<div class="toolbox"><h4>Tools we are evaluating</h4>
+<p>We are testing PDF repair and editing utilities against intentionally damaged sample files. Findings will be published here once testing is complete.</p></div>
+</article>
+
+<section class="plain" id="about">
+<h2>About FixIt Guides</h2>
+<p>FixIt Guides is an independent troubleshooting site. We write step-by-step guides for the problems people actually search for at 11 p.m. — a phone stuck on the Apple logo, a drive Windows wants to format, a PDF that refuses to open. Every guide starts with free, built-in options before mentioning any paid tool, and we only recommend software we have tested ourselves.</p>
+</section>
+
+<section class="plain" id="contact">
+<h2>Contact</h2>
+<p>Questions, corrections, or a guide request? Email <a href="mailto:mliu7899liang@gmail.com">mliu7899liang@gmail.com</a>. We read every message and typically reply within a few business days.</p>
+</section>
+
+<section class="plain" id="disclosure">
+<h2>Affiliate Disclosure</h2>
+<p>Some links on this site may be affiliate links. If you click one and make a purchase, we may earn a commission at no extra cost to you. This helps keep the guides free. Affiliate relationships never determine our conclusions: tools are evaluated on their merits, and paid placements are disclosed where they appear. Prices and availability are set by merchants and may change.</p>
+</section>
+
+</main>
+<footer>
+<p>© 2026 FixIt Guides · <a href="#about">About</a> · <a href="#contact">Contact</a> · <a href="#disclosure">Affiliate Disclosure</a></p>
+<p>Guides are general information. Always back up important data before attempting repairs.</p>
+</footer>
+</body>
+</html>
