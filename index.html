@@ -5,7 +5,7 @@
 <meta name='impact-site-verification' value='52cfe111-b834-402a-b4ad-d1a53261f7a4'>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FixIt Guides — Practical Troubleshooting for Phones, Drives &amp; Documents</title>
-<meta name="description" content="Free, step-by-step troubleshooting guides: iPhone error 4013 and boot loops, recovering files from RAW drives, and repairing corrupted PDFs.">
+<meta name="description" content="Free, step-by-step troubleshooting guides: iPhone error 4013 and boot loops, recovering files from RAW drives, repairing corrupted PDFs, and finding photos missing after a screen repair.">
 <style>
 :root{--ink:#17202a;--muted:#5d6d7e;--accent:#1a6fc4;--bg:#f7f9fb;--card:#fff;--line:#dde5ec;--warn:#fff8e6;--warnline:#e8c96a}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
@@ -35,6 +35,7 @@ footer a{color:#8fc1f0}
 <a href="#iphone-4013">iPhone Error 4013</a>
 <a href="#raw-drive">RAW Drive Recovery</a>
 <a href="#corrupt-pdf">Corrupted PDF</a>
+<a href="#missing-photos">Missing Photos</a>
 <a href="#about">About</a>
 <a href="#contact">Contact</a>
 </nav>
@@ -136,6 +137,31 @@ footer a{color:#8fc1f0}
 <p>Keep important PDFs in two places, copy files off removable drives before editing, and beware "optimizer" tools that rewrite in place without a backup.</p>
 <div class="toolbox"><h4>Tools we are evaluating</h4>
 <p>We are testing PDF repair and editing utilities against intentionally damaged sample files. Findings will be published here once testing is complete.</p></div>
+</article>
+
+<article id="missing-photos">
+<h2>Photos Missing After a Screen Repair? Check These Free Places First</h2>
+<p class="meta">Updated December 2026 · Reading time: 5 minutes · Android and iPhone</p>
+<p>Before paying for any recovery app, check the free places first — especially after a screen repair. Photos that seem to have vanished are often hidden, archived, or synced to a different account rather than permanently erased.</p>
+<h3>Step 1 — Cloud trash, archive, and the right account</h3>
+<ol>
+<li><strong>Google Photos:</strong> open Library → Trash, and also check Archive. Confirm you are signed in with the same Google account the phone used before the repair.</li>
+<li><strong>iCloud Photos:</strong> check Albums → Recently Deleted, and sign in at iCloud.com in a browser to see what the account actually holds.</li>
+<li><strong>Samsung Cloud / Google Drive:</strong> check both in a browser under the same account; a repair can leave the phone signed out or signed in as someone else.</li>
+</ol>
+<h3>Step 2 — Hidden folders on the phone (Android)</h3>
+<ol>
+<li>Open <strong>Files by Google</strong> → Menu → Settings, and enable "Show hidden files."</li>
+<li>Inspect <strong>DCIM</strong>, <strong>Pictures</strong>, and <strong>Android/media</strong> — messaging and camera apps often keep their own folders there.</li>
+<li>Look for a <code>.nomedia</code> file in a folder: it tells the gallery to skip that folder even though the photos are still present.</li>
+</ol>
+<h3>Step 3 — Verify over USB</h3>
+<p>Connect the phone to a PC or Mac by USB in File Transfer (MTP) mode and browse the DCIM folders directly. If the folders and files exist there, the gallery index simply failed to refresh — the photos are not lost. Copy them to the computer before doing anything else.</p>
+<div class="callout"><strong>An honest limit:</strong> modern Android and iOS phones use file-based encryption on internal storage, so third-party apps cannot recover permanently deleted files from internal flash without a backup. Any tool promising otherwise should be treated with skepticism.</div>
+<h3>Step 4 — If the photos were on a microSD card</h3>
+<p>Removable cards are the exception. Stop using the card, put it in a card reader, and run a <strong>free, read-only scan</strong> with a data-recovery application on a PC or Mac. Preview the results first: only consider paying if the scan shows your actual photos intact and recoverable. Recover to the computer, never back onto the same card.</p>
+<div class="toolbox"><h4>Tools we are evaluating</h4>
+<p>We are testing data-recovery applications for SD cards and external drives, checking whether free scans accurately preview recoverable files before any payment. Results will be published here after testing — no rankings until the tests are done.</p></div>
 </article>
 
 <section class="plain" id="about">
