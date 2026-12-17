@@ -1,0 +1,6 @@
+# FixIt Guides
+> Free step-by-step troubleshooting: iPhone error 4013, RAW drive recovery, corrupted PDF repair, missing photos after screen repair.
+Site: https://mliu7899liang-a11y.github.io/basic-website/
+API: https://mliu7899liang-a11y.github.io/basic-website/api/rescue.json
+OpenAPI: https://mliu7899liang-a11y.github.io/basic-website/api/openapi.json
+Disclosure: Some tool links may be affiliate links. Always use free scan/preview first.
